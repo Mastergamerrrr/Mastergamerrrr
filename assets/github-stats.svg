@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-labelledby="title description">
   <title id="title">Mastergamerrrr's contributions and language footprint</title>
-  <desc id="description">74 contributions from 2025-12-21 to 2026-12-20. 11 languages across 9 public repositories, including collaborations. Languages: HTML, TypeScript, JavaScript, Java, Python, CSS, ASP.NET, C#, GDScript, PowerShell, GDShader. Updated 2026-12-20.</desc>
+  <desc id="description">75 contributions from 2025-12-21 to 2026-12-21. 11 languages across 9 public repositories, including collaborations. Languages: HTML, TypeScript, JavaScript, Java, Python, GDScript, CSS, ASP.NET, C#, PowerShell, GDShader. Updated 2026-12-21.</desc>
   <defs><clipPath id="language-bar"><rect x="28" y="269" width="844" height="9" rx="4.5" /></clipPath></defs>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #c9d1d9; }
@@ -12,8 +12,8 @@
     .percent { font-size: 10px; }
   </style>
   <rect x=".5" y=".5" width="899" height="439" rx="8" fill="#0d1117" stroke="#30363d" />
-  <text class="heading" x="28" y="31">74 contributions in the last year</text>
-  <text class="muted" x="872" y="31" text-anchor="end">Updated 2026-12-20</text>
+  <text class="heading" x="28" y="31">75 contributions in the last year</text>
+  <text class="muted" x="872" y="31" text-anchor="end">Updated 2026-12-21</text>
   <text class="label" x="68.00" y="64">Dec</text>
   <text class="label" x="97.43" y="64">Jan</text>
   <text class="label" x="156.30" y="64">Feb</text>
@@ -394,7 +394,8 @@
     <rect x="818.57" y="132.87" width="11.72" height="11.72" rx="2" fill="#161b22"><title>0 contributions on 2026-12-17</title></rect>
     <rect x="818.57" y="147.58" width="11.72" height="11.72" rx="2" fill="#161b22"><title>0 contributions on 2026-12-18</title></rect>
     <rect x="818.57" y="162.30" width="11.72" height="11.72" rx="2" fill="#0e4429"><title>2 contributions on 2026-12-19</title></rect>
-    <rect x="833.28" y="74.00" width="11.72" height="11.72" rx="2" fill="#161b22"><title>0 contributions on 2026-12-20</title></rect></g>
+    <rect x="833.28" y="74.00" width="11.72" height="11.72" rx="2" fill="#161b22"><title>0 contributions on 2026-12-20</title></rect>
+    <rect x="833.28" y="88.72" width="11.72" height="11.72" rx="2" fill="#0e4429"><title>1 contribution on 2026-12-21</title></rect></g>
   <text class="muted" x="28" y="202">Daily contributions on GitHub</text>
   <text class="muted" x="737" y="202" text-anchor="end">Less</text>
   <rect x="746" y="191" width="12" height="12" rx="2" fill="#161b22" /><rect x="761" y="191" width="12" height="12" rx="2" fill="#0e4429" /><rect x="776" y="191" width="12" height="12" rx="2" fill="#006d32" /><rect x="791" y="191" width="12" height="12" rx="2" fill="#26a641" /><rect x="806" y="191" width="12" height="12" rx="2" fill="#39d353" />
@@ -402,26 +403,26 @@
   <line x1="28" y1="226" x2="872" y2="226" stroke="#30363d" />
   <text class="section" x="28" y="251">LANGUAGE FOOTPRINT</text>
   <text class="muted" x="872" y="251" text-anchor="end">11 languages / 9 public repos</text>
-  <g clip-path="url(#language-bar)"><rect x="28.0000" y="269" width="581.5209" height="9" fill="#e34c26"><title>HTML: 68.90%</title></rect><rect x="609.5209" y="269" width="95.3646" height="9" fill="#3178c6"><title>TypeScript: 11.30%</title></rect><rect x="704.8855" y="269" width="75.6834" height="9" fill="#f1e05a"><title>JavaScript: 8.97%</title></rect><rect x="780.5690" y="269" width="37.6914" height="9" fill="#b07219"><title>Java: 4.47%</title></rect><rect x="818.2604" y="269" width="22.5557" height="9" fill="#3572a5"><title>Python: 2.67%</title></rect><rect x="840.8161" y="269" width="9.6135" height="9" fill="#663399"><title>CSS: 1.14%</title></rect><rect x="850.4295" y="269" width="9.3818" height="9" fill="#9400ff"><title>ASP.NET: 1.11%</title></rect><rect x="859.8114" y="269" width="6.0319" height="9" fill="#178600"><title>C#: 0.71%</title></rect><rect x="865.8433" y="269" width="5.7268" height="9" fill="#355570"><title>GDScript: 0.68%</title></rect><rect x="871.5701" y="269" width="0.2823" height="9" fill="#012456"><title>PowerShell: 0.03%</title></rect><rect x="871.8524" y="269" width="0.1476" height="9" fill="#478cbf"><title>GDShader: 0.02%</title></rect></g>
+  <g clip-path="url(#language-bar)"><rect x="28.0000" y="269" width="578.4029" height="9" fill="#e34c26"><title>HTML: 68.53%</title></rect><rect x="606.4029" y="269" width="94.8533" height="9" fill="#3178c6"><title>TypeScript: 11.24%</title></rect><rect x="701.2562" y="269" width="75.2776" height="9" fill="#f1e05a"><title>JavaScript: 8.92%</title></rect><rect x="776.5338" y="269" width="37.4894" height="9" fill="#b07219"><title>Java: 4.44%</title></rect><rect x="814.0232" y="269" width="22.4347" height="9" fill="#3572a5"><title>Python: 2.66%</title></rect><rect x="836.4579" y="269" width="10.2112" height="9" fill="#355570"><title>GDScript: 1.21%</title></rect><rect x="846.6692" y="269" width="9.5619" height="9" fill="#663399"><title>CSS: 1.13%</title></rect><rect x="856.2311" y="269" width="9.3315" height="9" fill="#9400ff"><title>ASP.NET: 1.11%</title></rect><rect x="865.5626" y="269" width="5.9996" height="9" fill="#178600"><title>C#: 0.71%</title></rect><rect x="871.5622" y="269" width="0.2807" height="9" fill="#012456"><title>PowerShell: 0.03%</title></rect><rect x="871.8429" y="269" width="0.1571" height="9" fill="#478cbf"><title>GDShader: 0.02%</title></rect></g>
   <g transform="translate(28 307)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26" />
       <text class="language" x="17">HTML</text>
-      <text class="muted percent" x="17" y="16">68.9%</text>
+      <text class="muted percent" x="17" y="16">68.5%</text>
     </g>
     <g transform="translate(239 307)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6" />
       <text class="language" x="17">TypeScript</text>
-      <text class="muted percent" x="17" y="16">11.3%</text>
+      <text class="muted percent" x="17" y="16">11.2%</text>
     </g>
     <g transform="translate(450 307)">
       <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
       <text class="language" x="17">JavaScript</text>
-      <text class="muted percent" x="17" y="16">9.0%</text>
+      <text class="muted percent" x="17" y="16">8.9%</text>
     </g>
     <g transform="translate(661 307)">
       <circle cx="5" cy="-4" r="4.5" fill="#b07219" />
       <text class="language" x="17">Java</text>
-      <text class="muted percent" x="17" y="16">4.5%</text>
+      <text class="muted percent" x="17" y="16">4.4%</text>
     </g>
     <g transform="translate(28 349)">
       <circle cx="5" cy="-4" r="4.5" fill="#3572a5" />
@@ -429,23 +430,23 @@
       <text class="muted percent" x="17" y="16">2.7%</text>
     </g>
     <g transform="translate(239 349)">
+      <circle cx="5" cy="-4" r="4.5" fill="#355570" />
+      <text class="language" x="17">GDScript</text>
+      <text class="muted percent" x="17" y="16">1.2%</text>
+    </g>
+    <g transform="translate(450 349)">
       <circle cx="5" cy="-4" r="4.5" fill="#663399" />
       <text class="language" x="17">CSS</text>
       <text class="muted percent" x="17" y="16">1.1%</text>
     </g>
-    <g transform="translate(450 349)">
+    <g transform="translate(661 349)">
       <circle cx="5" cy="-4" r="4.5" fill="#9400ff" />
       <text class="language" x="17">ASP.NET</text>
       <text class="muted percent" x="17" y="16">1.1%</text>
     </g>
-    <g transform="translate(661 349)">
+    <g transform="translate(28 391)">
       <circle cx="5" cy="-4" r="4.5" fill="#178600" />
       <text class="language" x="17">C#</text>
-      <text class="muted percent" x="17" y="16">0.7%</text>
-    </g>
-    <g transform="translate(28 391)">
-      <circle cx="5" cy="-4" r="4.5" fill="#355570" />
-      <text class="language" x="17">GDScript</text>
       <text class="muted percent" x="17" y="16">0.7%</text>
     </g>
     <g transform="translate(239 391)">
